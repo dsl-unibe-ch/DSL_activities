@@ -6,6 +6,7 @@ parts:
     chapters:
     - file: collaborations/Collaborations_readme
     - file: collaborations/two-photon_tools.md
+    - file: collaborations/web_hosting.md
   - caption: Trainings
     chapters:
     - file: trainings/Trainings_readme
@@ -18,4 +19,3 @@ parts:
     chapters:
     - file: howto/Howto_readme
     - file: howto/Howto_ubelix_conda
-
