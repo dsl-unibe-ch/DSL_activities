@@ -6,7 +6,7 @@ parts:
     chapters:
     - file: collaborations/Collaborations_readme
     - file: collaborations/two-photon_tools.md
-    - file: collaborations/web_hosting.md
+    - file: collaborations/service_hosting.md
   - caption: Trainings
     chapters:
     - file: trainings/Trainings_readme
