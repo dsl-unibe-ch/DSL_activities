@@ -1,14 +1,6 @@
 # Service Hosting
 
-DSL has been supporting various organizational units at UniBE by setting up or maintaining systems which offer a variety of services used internally and externally.
-
-## Gotthelf Digital
-
-Gotthelf Digital is a digital edition developed at the Jeremias Gotthelf Research Center which is creating a complete scholarly edition of the works and letters that Jeremias Gotthelf authored during his lifetime.
-
-DSL is maintaining various services needed for the ongoing development of the digital edition as well as hosting the web presentation.
-
-[Gotthelf Digital](https://gotthelf-digital.ch/)
+DSL has been supporting various organizational units at UniBE by setting up or maintaining services which offer a variety of benefits internally and externally.
 
 ## Bernometer
 
