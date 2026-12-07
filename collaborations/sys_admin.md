@@ -1,4 +1,4 @@
-# System Administration
+# System Administration
 
 DSL has been supporting various organisational units at UniBE by setting up or maintaining systems which offer a variety of services used internally and externally.
 
