@@ -1,0 +1,32 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  title: DSL Activities
+  description: Examples of projects in various domains where DSL is involved
+  authors: 
+    - name: DSL
+  toc:
+    - file: README
+    - title: Collaborations
+      children:
+      - file: collaborations/Collaborations_readme
+      - file: collaborations/two-photon_tools.md
+      - file: collaborations/service_hosting.md
+      - file: collaborations/sys_admin.md
+    - title: Trainings
+      children:
+      - file: trainings/Trainings_readme
+    - title: Projects
+      children:
+      - file: projects/microfilm
+      - file: projects/DataTour.md
+      - file: projects/text_lab
+    - title: How-to guides
+      children:
+      - file: howto/Howto_readme
+      - file: howto/Howto_ubelix_conda
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
