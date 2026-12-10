@@ -28,4 +28,4 @@ project:
 site:
   template: book-theme
   options:
-      logo: assets/DSL_logo.png
+      logo: assets/images/DSL_logo.png
