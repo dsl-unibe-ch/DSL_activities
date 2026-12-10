@@ -5,6 +5,7 @@ project:
   description: Examples of projects in various domains where DSL is involved
   authors: 
     - name: DSL
+  thumbnail: assets/images/DSL_logo.png
   toc:
     - file: README
     - title: Collaborations
