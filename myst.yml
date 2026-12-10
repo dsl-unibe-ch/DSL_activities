@@ -27,6 +27,5 @@ project:
       - file: howto/Howto_ubelix_conda
 site:
   template: book-theme
-  # options:
-  #   favicon: favicon.ico
-  #   logo: site_logo.png
+  options:
+      logo: assets/DSL_logo.png
